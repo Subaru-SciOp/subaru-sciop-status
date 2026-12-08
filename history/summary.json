@@ -7,8 +7,8 @@
     "status": "down",
     "uptime": "90.93%",
     "uptimeDay": "84.29%",
-    "uptimeWeek": "86.26%",
-    "uptimeMonth": "87.99%",
+    "uptimeWeek": "86.02%",
+    "uptimeMonth": "87.93%",
     "uptimeYear": "90.93%",
     "time": 814,
     "timeDay": 696,
@@ -94,7 +94,7 @@
       "2026-12-05": 376,
       "2026-12-06": 530,
       "2026-12-07": 464,
-      "2026-12-08": 15
+      "2026-12-08": 39
     }
   },
   {
@@ -103,11 +103,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/pfs-etc.naoj.hawaii.edu.ico",
     "slug": "pfs-target-uploader-docs",
     "status": "down",
-    "uptime": "83.45%",
+    "uptime": "83.44%",
     "uptimeDay": "84.63%",
-    "uptimeWeek": "86.45%",
-    "uptimeMonth": "88.16%",
-    "uptimeYear": "83.45%",
+    "uptimeWeek": "86.21%",
+    "uptimeMonth": "88.11%",
+    "uptimeYear": "83.44%",
     "time": 724,
     "timeDay": 647,
     "timeWeek": 676,
@@ -192,7 +192,7 @@
       "2026-12-05": 372,
       "2026-12-06": 525,
       "2026-12-07": 459,
-      "2026-12-08": 10
+      "2026-12-08": 34
     }
   },
   {
@@ -201,11 +201,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/pfs-etc.naoj.hawaii.edu.ico",
     "slug": "pfs-flux-standard-star-lookup",
     "status": "down",
-    "uptime": "91.17%",
+    "uptime": "91.16%",
     "uptimeDay": "84.96%",
-    "uptimeWeek": "86.64%",
-    "uptimeMonth": "88.34%",
-    "uptimeYear": "91.17%",
+    "uptimeWeek": "86.41%",
+    "uptimeMonth": "88.29%",
+    "uptimeYear": "91.16%",
     "time": 544,
     "timeDay": 559,
     "timeWeek": 547,
@@ -290,7 +290,7 @@
       "2026-12-05": 367,
       "2026-12-06": 520,
       "2026-12-07": 454,
-      "2026-12-08": 5
+      "2026-12-08": 29
     }
   },
   {
@@ -357,8 +357,8 @@
     "status": "down",
     "uptime": "91.52%",
     "uptimeDay": "85.30%",
-    "uptimeWeek": "86.83%",
-    "uptimeMonth": "88.52%",
+    "uptimeWeek": "86.60%",
+    "uptimeMonth": "88.46%",
     "uptimeYear": "91.52%",
     "time": 1300,
     "timeDay": 1231,
@@ -443,7 +443,7 @@
       "2026-12-05": 362,
       "2026-12-06": 515,
       "2026-12-07": 449,
-      "2026-12-08": 1
+      "2026-12-08": 25
     }
   }
 ]
