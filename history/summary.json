@@ -4,16 +4,16 @@
     "url": "https://pfs-etc.naoj.hawaii.edu/etc/doc/index.html",
     "icon": "https://icons.duckduckgo.com/ip3/pfs-etc.naoj.hawaii.edu.ico",
     "slug": "psf-spectral-simulator",
-    "status": "down",
-    "uptime": "90.94%",
-    "uptimeDay": "82.23%",
-    "uptimeWeek": "83.87%",
-    "uptimeMonth": "87.44%",
-    "uptimeYear": "90.94%",
+    "status": "up",
+    "uptime": "90.84%",
+    "uptimeDay": "50.31%",
+    "uptimeWeek": "79.31%",
+    "uptimeMonth": "86.44%",
+    "uptimeYear": "90.84%",
     "time": 814,
-    "timeDay": 585,
-    "timeWeek": 651,
-    "timeMonth": 635,
+    "timeDay": 652,
+    "timeWeek": 658,
+    "timeMonth": 636,
     "timeYear": 814,
     "dailyMinutesDown": {
       "2026-09-09": 904,
@@ -94,7 +94,8 @@
       "2026-12-05": 376,
       "2026-12-06": 530,
       "2026-12-07": 464,
-      "2026-12-08": 256
+      "2026-12-08": 263,
+      "2026-12-09": 453
     }
   },
   {
@@ -102,17 +103,17 @@
     "url": "https://pfs-etc.naoj.hawaii.edu/uploader/doc/index.html",
     "icon": "https://icons.duckduckgo.com/ip3/pfs-etc.naoj.hawaii.edu.ico",
     "slug": "pfs-target-uploader-docs",
-    "status": "down",
-    "uptime": "83.49%",
-    "uptimeDay": "82.91%",
-    "uptimeWeek": "84.11%",
-    "uptimeMonth": "87.63%",
-    "uptimeYear": "83.49%",
-    "time": 724,
-    "timeDay": 468,
-    "timeWeek": 648,
-    "timeMonth": 554,
-    "timeYear": 724,
+    "status": "up",
+    "uptime": "83.32%",
+    "uptimeDay": "50.98%",
+    "uptimeWeek": "79.55%",
+    "uptimeMonth": "86.62%",
+    "uptimeYear": "83.32%",
+    "time": 723,
+    "timeDay": 569,
+    "timeWeek": 650,
+    "timeMonth": 556,
+    "timeYear": 723,
     "dailyMinutesDown": {
       "2026-09-09": 894,
       "2026-09-08": 26,
@@ -192,7 +193,8 @@
       "2026-12-05": 372,
       "2026-12-06": 525,
       "2026-12-07": 459,
-      "2026-12-08": 246
+      "2026-12-08": 253,
+      "2026-12-09": 453
     }
   },
   {
@@ -200,15 +202,15 @@
     "url": "https://pfs-etc.naoj.hawaii.edu/fluxstd-lookup/app",
     "icon": "https://icons.duckduckgo.com/ip3/pfs-etc.naoj.hawaii.edu.ico",
     "slug": "pfs-flux-standard-star-lookup",
-    "status": "down",
-    "uptime": "91.17%",
-    "uptimeDay": "83.58%",
-    "uptimeWeek": "84.35%",
-    "uptimeMonth": "87.81%",
-    "uptimeYear": "91.17%",
+    "status": "up",
+    "uptime": "91.07%",
+    "uptimeDay": "51.65%",
+    "uptimeWeek": "79.79%",
+    "uptimeMonth": "86.79%",
+    "uptimeYear": "91.07%",
     "time": 544,
-    "timeDay": 432,
-    "timeWeek": 521,
+    "timeDay": 443,
+    "timeWeek": 513,
     "timeMonth": 496,
     "timeYear": 544,
     "dailyMinutesDown": {
@@ -290,7 +292,8 @@
       "2026-12-05": 367,
       "2026-12-06": 520,
       "2026-12-07": 454,
-      "2026-12-08": 236
+      "2026-12-08": 243,
+      "2026-12-09": 453
     }
   },
   {
@@ -305,8 +308,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "97.51%",
     "time": 216,
-    "timeDay": 291,
-    "timeWeek": 201,
+    "timeDay": 216,
+    "timeWeek": 194,
     "timeMonth": 160,
     "timeYear": 216,
     "dailyMinutesDown": {
@@ -354,16 +357,16 @@
     "url": "https://pfs-jira.naoj.org/jira/",
     "icon": "https://icons.duckduckgo.com/ip3/pfs-jira.naoj.org.ico",
     "slug": "pfs-jira",
-    "status": "down",
-    "uptime": "91.61%",
-    "uptimeDay": "84.25%",
-    "uptimeWeek": "84.59%",
-    "uptimeMonth": "88.00%",
-    "uptimeYear": "91.61%",
+    "status": "up",
+    "uptime": "91.51%",
+    "uptimeDay": "52.32%",
+    "uptimeWeek": "80.03%",
+    "uptimeMonth": "86.97%",
+    "uptimeYear": "91.51%",
     "time": 1300,
-    "timeDay": 909,
-    "timeWeek": 1125,
-    "timeMonth": 1068,
+    "timeDay": 1089,
+    "timeWeek": 1141,
+    "timeMonth": 1069,
     "timeYear": 1300,
     "dailyMinutesDown": {
       "2026-09-10": 385,
@@ -443,7 +446,8 @@
       "2026-12-05": 362,
       "2026-12-06": 515,
       "2026-12-07": 449,
-      "2026-12-08": 226
+      "2026-12-08": 233,
+      "2026-12-09": 453
     }
   }
 ]
